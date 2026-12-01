@@ -1,0 +1,8 @@
+streamlit
+google-genai
+faiss-cpu
+numpy
+pandas
+matplotlib
+pypdf
+python-docx
